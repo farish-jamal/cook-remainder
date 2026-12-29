@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Cook Meal Reminders",
+    "slug": "cook-meal-reminders",
+    "version": "1.2.0",
+    "platforms": [
+      "android"
+    ],
+    "newArchEnabled": false,
+    "android": {
+      "package": "com.cookmeal.reminders",
+      "permissions": [
+        "android.permission.SCHEDULE_EXACT_ALARM"
+      ],
+      "allowBackup": false,
+      "versionCode": 3
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "defaultChannel": "meal-alert-v2",
+          "sounds": [
+            "./assets/meal_alert.wav"
+          ]
+        }
+      ]
+    ],
+    "updates": {
+      "enabled": false
+    }
+  }
+}
